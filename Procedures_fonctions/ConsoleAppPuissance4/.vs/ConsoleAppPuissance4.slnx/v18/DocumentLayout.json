@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\dfleurygouez\\Documents\\Programmation-Dotnet-Sio1\\Procedures_fonctions\\ConsoleAppPuissance4\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A3FF1EC6-A5DA-4CD2-86E8-869F4D8C621A}|ConsoleAppPuissance4\\ConsoleAppPuissance4.csproj|c:\\users\\dfleurygouez\\documents\\programmation-dotnet-sio1\\procedures_fonctions\\consoleapppuissance4\\consoleapppuissance4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3FF1EC6-A5DA-4CD2-86E8-869F4D8C621A}|ConsoleAppPuissance4\\ConsoleAppPuissance4.csproj|solutionrelative:consoleapppuissance4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5F678DDF-0D1A-4378-7761-BF44261629DB}|ConsoleAppPuissance4\\ConsoleAppPuissance4.csproj|c:\\users\\dfleurygouez\\documents\\programmation-dotnet-sio1\\procedures_fonctions\\consoleapppuissance4\\consoleapppuissance4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F678DDF-0D1A-4378-7761-BF44261629DB}|ConsoleAppPuissance4\\ConsoleAppPuissance4.csproj|solutionrelative:consoleapppuissance4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,10 +24,11 @@
               "RelativeDocumentMoniker": "ConsoleAppPuissance4\\Program.cs",
               "ToolTip": "C:\\Users\\dfleurygouez\\Documents\\Programmation-Dotnet-Sio1\\Procedures_fonctions\\ConsoleAppPuissance4\\ConsoleAppPuissance4\\Program.cs",
               "RelativeToolTip": "ConsoleAppPuissance4\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T12:27:34.692Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }
